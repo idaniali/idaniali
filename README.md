@@ -1,16 +1,15 @@
 <!-- 👋 Welcome Banner -->
 <h1 align="center">Hey there 👋 I'm Daniel Ebrahimi (idaniali)</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?duration=3000&color=%2336BCF7&lines=Cybersecurity+Engineer+🔒;DevOps+%26+Cloud+☁️;CI%2FCD+%26+Automation+🚀;Open+Source+Contributor+💡" />
+  <img src="https://readme-typing-svg.herokuapp.com?duration=3000&color=%2336BCF7&lines=CDevOps+%26+Cloud+☁️;CI%2FCD+%26+Automation+🚀;Open+Source+Contributor+💡" />
 </p>
 
 ---
 
 ## 🧑‍💻 About Me
-- 🛡️ Cybersecurity Engineer | ☁️ Cloud & DevOps Enthusiast  
+- ☁️ Cloud & DevOps Enthusiast  
 - عاشق ساختن زیرساخت‌های امن، مقیاس‌پذیر و اتوماسیون شده  
 - عاشق یادگیری تکنولوژی‌های جدید و به اشتراک گذاشتن دانش 🚀  
-- «امنیت + سرعت = هنر DevSecOps» ✨  
 
 ---
 
@@ -26,11 +25,9 @@
 
 ## 🚀 Things I’m Learning Next
 - AWS Advanced (EKS, Lambda, CloudFormation) ☁️  
-- Cloud Security (IAM Best Practices, Zero Trust, Secrets Management) 🔑  
 - Advanced Kubernetes (Istio, Service Mesh, Operators) 🌀  
 - GitOps with ArgoCD & FluxCD 🔄  
 - Observability (Prometheus Operator, Loki, OpenTelemetry) 📊  
-- DevSecOps (SAST/DAST, Security in CI/CD) 🛡️  
 - Golang for DevOps Tools 🐹  
 
 ---
