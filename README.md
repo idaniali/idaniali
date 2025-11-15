@@ -63,7 +63,7 @@
 - 📦 Public Repos: **20**  
 - ⭐ Stars Earned: **83**  
 - 👥 Followers: **63**  
-- 🔑 Key Topics: *AI* · *DevOps* · *Security* · *Software Development*  
+- 🔑 Key Topics: *AI* · *DevOps*  · *Software Development*  
 
 ---
 
