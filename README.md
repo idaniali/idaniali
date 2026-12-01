@@ -1,7 +1,7 @@
 <!-- 👋 Welcome Banner -->
 <h1 align="center">Hey there 👋 I'm Daniel Ebrahimi (idaniali)</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?duration=3000&color=%2336BCF7&lines=CDevOps+%26+Cloud+☁️;CI%2FCD+%26+Automation+🚀;Open+Source+Contributor+💡" />
+  <img src="https://readme-typing-svg.herokuapp.com?duration=3000&color=%2336BCF7&lines=DevOps+%26+Cloud+☁️;CI%2FCD+%26+Automation+🚀;Open+Source+Contributor+💡" />
 </p>
 
 ---
